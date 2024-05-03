@@ -45,3 +45,13 @@
 * University project coordinators: Faculty members or administrative staff overseeing the project collaboration with the university.
 
 ## Communication Stakeholder Register
+
+| Stakeholders                    | Document Name               | Document Format            | Contact Person            | Due                      |
+|---------------------------------|-----------------------------|----------------------------|---------------------------|--------------------------|
+| Sir Saad Salman                 | Monthly Status Report      | Email                      | Project Manager (Murtaza Haider) | Last Friday of each month |
+|                                 | Strategic Planning Meetings| In-person/Online Meetings | Project Manager (Murtaza Haider) | Bi-weekly on Mondays     |
+| Eesha Shafqat, Murtaza Haider, Abdullah Tariq Gill | Daily Progress Updates | WhatsApp group messages    | Project Manager (Murtaza Haider) | Daily                    |
+|                                 | Weekly Task Assignments    | Project Management Tool (e.g., Trello) | Project Manager (Murtaza Haider) | Every Monday             |
+| Students and Parents           | System Functionalities Update | Online/In-person Meetings | Project Manager (Murtaza Haider) | As needed                |
+| University                     | Periodic Reports            | Official University Email | Project Manager (Murtaza Haider) | As scheduled             |
+|                                 | Presentations              | In-person Meetings         | Project Manager (Murtaza Haider) | As scheduled             |
