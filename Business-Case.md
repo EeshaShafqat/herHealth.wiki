@@ -1,8 +1,6 @@
 
 # Project Wiki: HerHealth – Women's Health App <br>
 
-
-
 ## Business Case <br>
 
 ### Introduction <br>
@@ -28,8 +26,7 @@ herHealth appeals to a diverse spectrum of stakeholders within the realm of wome
 **Advocacy Groups and Nonprofits:** Organizations dedicated to women's health advocacy and empowerment find value in herHealth's community forums and data-driven approach, fostering collaboration, awareness, and support for their causes. <br><br>
 **Educators and Researchers:** Educators and researchers in the field of women's health can utilize herHealth as a rich source of data and insights for academic studies, curriculum development, and public health initiative6. Kick-off meeting agenda and minutes
  
- <br><br>
-# All meetings   <br><br>
+
 
 
 
