@@ -1,4 +1,4 @@
-### Project Charter:
+## Identity of the Project
 
 **Project Title:** HerHealth: Empowering Women's Health in Pakistan
 
